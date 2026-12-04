@@ -174,7 +174,6 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 
 ## Limites connues
 
-- Une quinzaine de libellés de menu restent à voir en jeu (ex. le menu des natures « Jovial (+Vitesse -Att. Spé.) ») : ils pourraient être coupés à l'écran. Les autres ont été vérifiés sur émulateur.
 - Le petit « HP » vert à côté des barres de vie (combat, équipe, résumé) reste en anglais.
 - Les étiquettes en images sont en petites capitales sans accent, faute de place (DEFENSE, ELECTR, ETHER).
 - La taille des Magicarpe et des Scarhino s'affiche en pouces : c'est le jeu d'origine qui fait ce calcul.
