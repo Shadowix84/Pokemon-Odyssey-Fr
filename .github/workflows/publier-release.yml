@@ -23,6 +23,7 @@ on:
 permissions:
   contents: write
   issues: write
+  discussions: write
 
 # Un seul lancement à la fois : un double clic attend le premier, puis s'arrête car le tag existe déjà.
 concurrency:
@@ -124,12 +125,21 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
           GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
+          set -euo pipefail
+          # annonce automatique dans les Discussions, si la catégorie « Annonces » existe
+          CAT=$(gh api graphql -f query='query($o:String!,$r:String!){repository(owner:$o,name:$r){discussionCategories(first:25){nodes{name}}}}' \
+                  -f o="${REPO%%/*}" -f r="${REPO##*/}" --jq '.data.repository.discussionCategories.nodes[].name' 2>/dev/null \
+                | grep -x -m1 -E 'Annonces|Announcements' || true)
+          EXTRA=()
+          if [ -n "$CAT" ]; then EXTRA=(--discussion-category "$CAT"); fi
           gh release create "$VERSION" "${{ steps.verif.outputs.patch }}" \
             --title "${{ steps.verif.outputs.titre }}" \
             --notes-file notes.md \
             --target "${{ steps.maj.outputs.sha }}" \
-            --latest
+            --latest "${EXTRA[@]}"
+          [ -n "$CAT" ] && echo "Annonce publiée dans les Discussions (catégorie « $CAT »)" >> "$GITHUB_STEP_SUMMARY" || true
           echo "### Release publiée : ${{ steps.verif.outputs.titre }}" >> "$GITHUB_STEP_SUMMARY"
           echo "${{ github.server_url }}/${{ github.repository }}/releases/tag/$VERSION" >> "$GITHUB_STEP_SUMMARY"
 

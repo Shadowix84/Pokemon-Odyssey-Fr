@@ -32,13 +32,19 @@ Garde aussi en tête que la place à l'écran est limitée : une proposition plu
 Chaque version est testée automatiquement sur émulateur, mais rien ne remplace une vraie partie. Ce qui aide le plus :
 
 - [ ] Le menu principal affiche le bon numéro de version (« Continuer v4.1.x » pour la version FR4.1.x)
-- [ ] Les **libellés de menu** ne sont pas coupés (équipe, SAC, PC, options, quêtes) : c'est la principale limite connue
+- [ ] Les **libellés de menu** ne sont pas coupés (équipe, SAC, PC, options, quêtes)
 - [ ] Les **dialogues** de ta zone actuelle s'affichent en entier, sans texte en anglais
 - [ ] Les points « Nouveautés » de la [dernière release](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest) fonctionnent
 
 Si quelque chose cloche, ouvre une [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose).
 
+## 4. Poser une question ou discuter
+
+Pour une question sur l'installation, un avis ou une idée, passe par les **[Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions)** plutôt que par une issue : les issues servent uniquement aux bugs et aux propositions de traduction.
+
 ## Ce qu'il ne faut pas faire
 
 - Partager ou demander une ROM : seul le patch est distribué.
 - Envoyer des pull requests : la traduction est générée par des outils qui ne sont pas dans ce dépôt. Passe par les formulaires, c'est plus rapide.
+
+Merci de rester bienveillant dans les échanges : voir le [code de conduite](CODE_OF_CONDUCT.md).

@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Poser une question ou discuter
+    url: https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions
+    about: Installation, avis, idées… Les issues servent uniquement aux bugs et aux propositions de traduction.

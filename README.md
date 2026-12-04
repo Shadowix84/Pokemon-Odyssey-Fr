@@ -12,7 +12,7 @@
 
 Traduction française non officielle de la ROM hack GBA **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)** : une aventure dans le Labyrinthe d'Yggdrasil et ses huit Strates, sur une base Pokémon Rouge Feu.
 
-> **[⬇ Télécharger le dernier patch](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest)** · [Comment jouer](#comment-jouer) · [Signaler un bug](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) · 🇬🇧 [In English](#in-english)
+> **[⬇ Télécharger le dernier patch](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest)** · [Comment jouer](#comment-jouer) · [Signaler un bug](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) · 💬 [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) · 🇬🇧 [In English](#in-english)
 
 ## Bande-annonce
 
@@ -22,9 +22,25 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 
 <p align="center"><a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/raw/main/assets/bande-annonce.mp4">⬇ Télécharger la vidéo (MP4, 6,5 Mo)</a></p>
 
+## Captures d'écran
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/captures/01-ecran-titre.png" width="100%" alt="Écran titre"><br><sub>Écran titre</sub></td>
+    <td align="center"><img src="assets/captures/02-histoire.png" width="100%" alt="Introduction : « Que cherches-tu ? »"><br><sub>L'introduction</sub></td>
+    <td align="center"><img src="assets/captures/03-dialogue.png" width="100%" alt="Dialogue dans la maison de Nyx"><br><sub>Les dialogues</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/captures/04-menu.png" width="100%" alt="Menu principal : Pokédex, Pokémon, Sac, Statut, Sauver, Quêtes"><br><sub>Le menu</sub></td>
+    <td align="center"><img src="assets/captures/05-resume.png" width="100%" alt="Écran Résumé, page Stats"><br><sub>L'écran Résumé</sub></td>
+    <td align="center"><img src="assets/captures/06-combat.png" width="100%" alt="Combat : « Un Racaillou sauvage apparaît ! »"><br><sub>Les combats</sub></td>
+  </tr>
+</table>
+
 ## Sommaire
 
 - [Bande-annonce](#bande-annonce)
+- [Captures d'écran](#captures-décran)
 - [Statut](#statut)
 - [Ce qui est traduit](#ce-qui-est-traduit)
 - [Comment jouer](#comment-jouer)
@@ -35,6 +51,7 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 - [Limites connues](#limites-connues)
 - [Historique des versions](#historique-des-versions)
 - [Signaler un bug ou proposer une traduction](#signaler-un-bug-ou-proposer-une-traduction)
+- [Questions et discussions](#questions-et-discussions)
 - [Crédits](#crédits)
 - [In English](#in-english)
 - [Mentions](#mentions)
@@ -146,7 +163,7 @@ Tout le texte du jeu est traduit : [signale-le](https://github.com/Shadowix84/Po
 <details>
 <summary><b>Quand sort la prochaine version ?</b></summary>
 
-Il n'y a pas de date fixe : les nouvelles versions corrigent les problèmes signalés dans les issues. Elles sont publiées dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases). Pour être prévenu, clique sur **Watch** → **Custom** → **Releases** en haut de cette page.
+Il n'y a pas de date fixe : les nouvelles versions corrigent les problèmes signalés dans les issues. Elles sont publiées dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases). Chaque nouvelle version est aussi annoncée dans les [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions/categories/annonces). Pour être prévenu, clique sur **Watch** → **Custom** → **Releases** en haut de cette page.
 </details>
 
 ## Choix de traduction
@@ -191,6 +208,12 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 | FR4.1.32 | En-tête du menu des quêtes en français (« Quêtes annexes », « Préc. », « Suiv. ») (issue #6) |
 | FR4.1.31 | Message de la boutique « Voilà ! Merci ! » traduit ; descriptions des CT et CS remises en forme pour la Boîte CT (issues #2 et #3) |
 | FR4.1.30 | **Correctif important** : gel au gain de niveau hors combat et autres octets modifiés par erreur dans toutes les versions précédentes (audit complet de la ROM) ; message de gain d'EXP, descriptions du SAC, « Temps », « Argent », écran Continuer (regroupe FR4.1.29) |
+
+<details>
+<summary><b>Versions précédentes</b> (FR4.1.2 à FR4.1.28, toutes avec des bugs ⚠️)</summary>
+
+| Version | Contenu |
+|---|---|
 | FR4.1.28 | ⚠️ Traduction complète : crédits de fin et textes de Rouge Feu restés dans la ROM (regroupe FR4.1.24 à FR4.1.27) |
 | FR4.1.23 | ⚠️ Scripts du hack (Journal de quête, Codex, niveau maximum, scènes de Karin restées en italien) et interface secondaire de Rouge Feu (AIDE, VÉRIF. STARS, messages des menus) (regroupe FR4.1.21 et FR4.1.22) |
 | FR4.1.20 | ⚠️ Descriptions du Pokédex (410 fiches) ; correction du souvenir d'Hephaestus dans l'Antre Porcelaine, cassé depuis FR4.1.17 |
@@ -205,6 +228,8 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 | FR4.1.4 | ⚠️ Dialogues de Talrega (café de Lixin, Capitaines, Guilde, panneaux) ; descriptions des objets, talents et attaques ; catégories du Pokédex inventées par le hack (regroupe FR4.1.3) |
 | FR4.1.2 | ⚠️ Première version : noms, lieux, dresseurs, menus et messages de combat |
 
+</details>
+
 Le détail de chaque version est dans le [journal des modifications](CHANGELOG.md).
 
 ## Signaler un bug ou proposer une traduction
@@ -216,6 +241,16 @@ Tout passe par les **[issues GitHub](https://github.com/Shadowix84/Pokemon-Odyss
 
 Indique ta version (ex. FR4.1.37), l'endroit dans le jeu et, si possible, une capture d'écran. S'il manque une information, je te la demande dans l'issue : sans réponse sous 14 jours, elle est fermée automatiquement (tu peux la rouvrir à tout moment). Pour aider autrement (tester une version, par exemple), lis le [guide de contribution](CONTRIBUTING.md).
 
+## Questions et discussions
+
+Une question sur l'installation, un avis sur la traduction, envie de parler du jeu ? Rendez-vous dans les **[Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions)** :
+
+- **Annonces** : chaque nouvelle version y est publiée ;
+- **Questions** : l'aide pour installer ou jouer ;
+- **Discussions** : tout le reste.
+
+Les bugs et les fautes, eux, se signalent dans les [issues](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) : c'est là qu'ils sont suivis et corrigés. Merci de respecter le [code de conduite](CODE_OF_CONDUCT.md).
+
 ## Crédits
 
 - Équipe de Pokémon Odyssey, pour la ROM hack d'origine
@@ -223,7 +258,7 @@ Indique ta version (ex. FR4.1.37), l'endroit dans le jeu et, si possible, une ca
 
 ## In English
 
-**What is this?** ([trailer](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/blob/main/assets/bande-annonce.mp4)) An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)**, based on Pokémon FireRed. The translation is complete: names, menus, battle messages, descriptions, all of the story dialogue, the Pokédex, event scripts and the credits are in French.
+**What is this?** ([trailer](#bande-annonce)) An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)**, based on Pokémon FireRed. The translation is complete: names, menus, battle messages, descriptions, all of the story dialogue, the Pokédex, event scripts and the credits are in French.
 
 **Versions before FR4.1.30 have bugs** (the game can freeze when a party Pokémon that did not battle levels up). Always use the latest patch: save files are compatible.
 
@@ -234,7 +269,7 @@ Indique ta version (ex. FR4.1.37), l'endroit dans le jeu et, si possible, une ca
 
 No ROM is distributed here, only the translation patch. Each French patch applies directly to the Odyssey v4.1.1 EXPANDED BAG ROM.
 
-**Bugs and feedback:** open an [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) (English is fine).
+**Bugs and feedback:** open an [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) (English is fine). Questions are welcome in the [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions).
 
 **Credits:** the Pokémon Odyssey team for the original hack; French translation by Shadowix84.
 

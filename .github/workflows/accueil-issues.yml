@@ -12,6 +12,33 @@ jobs:
   accueil:
     runs-on: ubuntu-latest
     steps:
+      - name: Poser l'étiquette du type de problème
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          CORPS: ${{ github.event.issue.body }}
+        run: |
+          set -euo pipefail
+          ETIQ=$(python3 - <<'PY'
+          import os, re
+          corps = os.environ.get('CORPS') or ''
+          m = re.search(r'### Type de problème\s+(.+)', corps)
+          choix = m.group(1).strip() if m else ''
+          types = {
+              "Faute de traduction ou d'orthographe": 'faute de traduction',
+              'Texte coupé ou qui dépasse': 'texte coupé',
+              'Texte encore en anglais': 'texte en anglais',
+              'Le jeu se fige ou plante': 'bug bloquant',
+          }
+          print(types.get(choix, ''))
+          PY
+          )
+          if [ -n "$ETIQ" ]; then
+            gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=$ETIQ" > /dev/null
+            echo "#$NUM : étiquette « $ETIQ » posée d'après le formulaire" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Répondre à la nouvelle issue
         env:
           GH_TOKEN: ${{ github.token }}
