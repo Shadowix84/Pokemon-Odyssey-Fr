@@ -24,6 +24,11 @@ permissions:
   contents: write
   issues: write
 
+# Un seul lancement à la fois : un double clic attend le premier, puis s'arrête car le tag existe déjà.
+concurrency:
+  group: publier-release
+  cancel-in-progress: false
+
 jobs:
   publier:
     runs-on: ubuntu-latest

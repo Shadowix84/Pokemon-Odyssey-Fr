@@ -1,0 +1,142 @@
+# Réponses automatiques aux étiquettes « infos manquantes », « mauvaise ROM » et « doublon ».
+#  - « infos manquantes » : message qui demande la version, l'endroit et une capture.
+#      Le joueur répond -> l'étiquette est retirée et « à trier » est remise.
+#      Pas de réponse au bout de 14 jours -> message poli et fermeture (vérifié chaque jour).
+#  - « mauvaise ROM » : message qui explique comment vérifier la ROM, puis fermeture.
+#  - « doublon » : message « déjà signalé », puis fermeture.
+name: Étiquettes des issues
+
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+env:
+  JOURS: "14"
+
+jobs:
+  etiquette:
+    if: >-
+      github.event_name == 'issues' &&
+      contains(fromJSON('["infos manquantes","mauvaise ROM","doublon"]'), github.event.label.name)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Répondre selon l'étiquette
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+          ETIQUETTE: ${{ github.event.label.name }}
+          ROM: ${{ github.server_url }}/${{ github.repository }}#vérifier-ta-rom
+        run: |
+          set -euo pipefail
+          case "$ETIQUETTE" in
+            "infos manquantes")
+              cat > msg.md <<MSG
+          <!-- infos-manquantes -->
+          Merci pour ton signalement ! Pour que je puisse trouver le problème, il me manque quelques informations :
+
+          - **ta version** : elle s'affiche dans le menu principal, à côté de « Continuer » (ex. v4.1.37) ;
+          - **l'endroit exact** dans le jeu : lieu, personnage, menu ou combat ;
+          - si possible, **une capture d'écran** (glisse l'image dans ta réponse).
+
+          Réponds simplement ici. Sans réponse d'ici ${JOURS} jours, l'issue sera fermée automatiquement : tu pourras la rouvrir à tout moment.
+
+          *Message automatique*
+          MSG
+              FERMER=non ;;
+            "mauvaise ROM")
+              cat > msg.md <<MSG
+          Merci pour ton signalement ! 🙏
+
+          D'après ta description, le patch a sans doute été appliqué sur **une autre ROM** que celle attendue. Dans ce cas, le jeu peut afficher des textes bizarres, planter ou refuser le patch : ce n'est pas un bug de la traduction.
+
+          **Pour régler ça :**
+          1. Vérifie ta ROM avec les empreintes de la section [Vérifier ta ROM](${ROM}) du README ;
+          2. Applique le patch FR sur la bonne ROM (Odyssey v4.1.1), puis relance le jeu.
+
+          Je ferme cette issue. Si le problème est toujours là avec la bonne ROM, rouvre-la en le précisant.
+
+          *Message automatique*
+          MSG
+              FERMER=oui ;;
+            "doublon")
+              cat > msg.md <<MSG
+          Merci pour ton signalement ! 🙏
+
+          Ce problème a **déjà été signalé** et il est suivi dans une autre issue. Je ferme celle-ci pour garder tout au même endroit.
+
+          Tu peux suivre l'avancée dans la liste des [issues](${{ github.server_url }}/${{ github.repository }}/issues). La correction sera annoncée dans la prochaine release.
+
+          *Message automatique*
+          MSG
+              FERMER=oui ;;
+          esac
+          sed -i 's/^          //' msg.md
+          gh api "repos/$REPO/issues/$NUM/comments" -F body=@msg.md > /dev/null
+          if [ "$FERMER" = oui ]; then
+            gh api -X PATCH "repos/$REPO/issues/$NUM" -f state=closed -f state_reason=not_planned > /dev/null
+          fi
+          echo "#$NUM : réponse « $ETIQUETTE » envoyée (fermée : $FERMER)" >> "$GITHUB_STEP_SUMMARY"
+
+  reponse-du-joueur:
+    if: >-
+      github.event_name == 'issue_comment' &&
+      github.event.issue.pull_request == null &&
+      github.event.comment.user.login == github.event.issue.user.login &&
+      contains(github.event.issue.labels.*.name, 'infos manquantes')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remettre l'issue à trier
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          gh api -X DELETE "repos/$REPO/issues/$NUM/labels/infos%20manquantes" > /dev/null || true
+          gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=à trier" > /dev/null
+          echo "#$NUM : le joueur a répondu, issue remise « à trier »" >> "$GITHUB_STEP_SUMMARY"
+
+  sans-reponse:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fermer les issues restées sans réponse
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh api -X GET "repos/$REPO/issues" -f state=open -f labels="infos manquantes" -f per_page=100 \
+            --jq '.[] | select(.pull_request == null) | "\(.number)\t\(.user.login)"' > attente.tsv
+          echo "Issues en attente d'informations : $(grep -c . attente.tsv || true)" >> "$GITHUB_STEP_SUMMARY"
+          LIMITE=$(date -u -d "-${JOURS} days" +%s)
+          while IFS=$'\t' read -r NUM AUTEUR; do
+            [ -z "$NUM" ] && continue
+            gh api --paginate "repos/$REPO/issues/$NUM/comments?per_page=100" \
+              --jq '.[] | "\(.created_at)\t\(.user.login)\t\(.body | contains("<!-- infos-manquantes -->"))"' > coms.tsv
+            # date de la demande d'informations (la plus récente)
+            DEMANDE=$(awk -F'\t' '$3=="true"{d=$1} END{print d}' coms.tsv)
+            if [ -z "$DEMANDE" ]; then
+              echo "- #$NUM : pas de demande automatique trouvée, ignorée" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
+            # le joueur a-t-il répondu après la demande ?
+            if awk -F'\t' -v d="$DEMANDE" -v a="$AUTEUR" '$1>d && $2==a{r=1} END{exit !r}' coms.tsv; then
+              echo "- #$NUM : le joueur a répondu, on attend ta vérification" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
+            if [ "$(date -u -d "$DEMANDE" +%s)" -gt "$LIMITE" ]; then
+              echo "- #$NUM : demande du ${DEMANDE:0:10}, délai pas encore écoulé" >> "$GITHUB_STEP_SUMMARY"; continue
+            fi
+            printf 'Faute de réponse depuis %s jours, je ferme cette issue. 🙂\n\nPas de souci : **rouvre-la** (bouton « Reopen issue » en bas) dès que tu as ta version, l’endroit dans le jeu et, si possible, une capture d’écran.\n\nMerci encore pour ton aide !\n\n*Message automatique*\n' "$JOURS" > msg.md
+            gh api "repos/$REPO/issues/$NUM/comments" -F body=@msg.md > /dev/null
+            gh api -X PATCH "repos/$REPO/issues/$NUM" -f state=closed -f state_reason=not_planned > /dev/null
+            echo "- #$NUM : fermée (sans réponse depuis le ${DEMANDE:0:10})" >> "$GITHUB_STEP_SUMMARY"
+          done < attente.tsv
