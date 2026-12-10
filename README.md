@@ -253,7 +253,7 @@ Les bugs et les fautes, eux, se signalent dans les [issues](https://github.com/S
 
 ## Crédits
 
-- Équipe de Pokémon Odyssey, pour la ROM hack d'origine
+- Équipe de Pokémon Odyssey, pour la ROM hack d'origine : retrouve le créateur (Paco Scarso) et ses projets sur [sa page de liens](https://linktr.ee/pacoscarso)
 - Traduction française : Shadowix84
 
 ## In English
@@ -271,7 +271,7 @@ No ROM is distributed here, only the translation patch. Each French patch applie
 
 **Bugs and feedback:** open an [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) (English is fine). Questions are welcome in the [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions).
 
-**Credits:** the Pokémon Odyssey team for the original hack; French translation by Shadowix84.
+**Credits:** the Pokémon Odyssey team for the original hack (find the creator, Paco Scarso, and his projects on [his link page](https://linktr.ee/pacoscarso)); French translation by Shadowix84.
 
 ## Mentions
 
