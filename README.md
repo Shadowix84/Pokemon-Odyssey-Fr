@@ -14,6 +14,22 @@ Traduction française non officielle de la ROM hack GBA **Pokémon Odyssey COMPL
 
 > **[⬇ Télécharger le dernier patch](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest)** · [Comment jouer](#comment-jouer) · [Signaler un bug](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) · 💬 [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) · 🇬🇧 [In English](#in-english)
 
+## À propos du jeu
+
+> Bienvenue à Talrega, une île mystérieuse dont le destin est intimement lié à un immense labyrinthe : le Labyrinthe d'Yggdrasil.
+>
+> Contrairement aux Pokémon traditionnels, tu ne pars pas à la conquête des huit arènes pour devenir Maître Pokémon.
+>
+> Tu incarnes Nyx, une jeune aventurière qui rejoint une guilde d'explorateurs. Son objectif est de découvrir les secrets d'un gigantesque labyrinthe souterrain, enfoui sous un désert et constitué de huit niveaux appelés les Strates.
+>
+> Ce labyrinthe attire des aventuriers du monde entier. On raconte qu'il renferme des trésors extraordinaires, des ressources rares et des mystères encore inexpliqués.
+>
+> Mais l'exploration est dangereuse : chaque niveau possède ses propres créatures, ses difficultés et ses gardiens.
+>
+> Tu devras donc constituer une équipe solide, préparer tes expéditions, récolter des ressources et affronter des adversaires particulièrement redoutables.
+>
+> Pokémon Odyssey est avant tout une aventure d'exploration, de découverte et de stratégie.
+
 ## Bande-annonce
 
 1 minute, avec musique : l'histoire, les menus, l'écran Résumé et un combat, filmés dans la version FR4.1.37. Clique sur ▶ pour la lancer.
@@ -39,6 +55,7 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 
 ## Sommaire
 
+- [À propos du jeu](#à-propos-du-jeu)
 - [Bande-annonce](#bande-annonce)
 - [Captures d'écran](#captures-décran)
 - [Statut](#statut)
@@ -61,6 +78,8 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 - **Traduction complète** : FR4.1.37, pour Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG), base Rouge Feu anglaise (« 1636 - Pokémon Fire Red (U)(Squirrels) »)
 - Dans le menu principal, « Continue v4.1.1 » devient « Continuer v4.1.37 »
 - Chaque version passe des contrôles automatiques avant d'être publiée : relecture de la ROM, tests sur émulateur (démarrage, combats, montée de niveau, parties au hasard) et recherche des textes restés en anglais
+
+> 🔜 **À venir : compatibilité avec la v4.0.3.** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc plus compatibles avec cette version. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. Une version française pour la 4.0.3 est prévue, sans date pour l'instant : les annonces seront publiées dans les [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) et dans les [releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
 
 > ⚠️ **Les versions avant FR4.1.30 ont des bugs** (le jeu peut se figer quand un Pokémon hors combat monte de niveau). Mets à jour : ta sauvegarde reste compatible. Détail dans [Versions à éviter](#versions-à-éviter).
 
@@ -141,6 +160,12 @@ Non. Chaque patch FR s'applique directement sur la ROM Odyssey v4.1.1 (EXPANDED 
 <summary><b>Ma sauvegarde de la version anglaise marche-t-elle ?</b></summary>
 
 La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 devrait fonctionner. Fais quand même une copie de ton fichier de sauvegarde avant. Pour que l'émulateur la retrouve, donne-lui le même nom que la nouvelle ROM (par exemple `Pokémon Odyssey COMPLETE FR4.1.37 EXPANDED BAG.sav`). Les noms que tu as déjà saisis (ton personnage, les surnoms de tes Pokémon) restent tels quels.
+</details>
+
+<details>
+<summary><b>Et ma sauvegarde de la v4.0.3 ?</b></summary>
+
+Elle n'est pas compatible avec la v4.1.x : la version 4.1 a modifié la structure du sac et des données associées. Si tu as commencé ton aventure en 4.0.3, termine-la dans cette version (le développeur la conserve pour cela). Une traduction française de la 4.0.3 est prévue : elle sera annoncée ici, dans les Discussions et dans les releases.
 </details>
 
 <details>
@@ -270,6 +295,10 @@ Les bugs et les fautes, eux, se signalent dans les [issues](https://github.com/S
 No ROM is distributed here, only the translation patch. Each French patch applies directly to the Odyssey v4.1.1 EXPANDED BAG ROM.
 
 **Bugs and feedback:** open an [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) (English is fine). Questions are welcome in the [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions).
+
+**About the game.** Welcome to Talrega, a mysterious island whose fate is tied to a huge labyrinth: Yggdrasil's Labyrinth. Forget the eight Gyms: you play Nyx, a young adventurer who joins an explorers' guild to uncover the secrets of a gigantic underground labyrinth buried under a desert and made of eight levels called Strata. Each level has its own creatures, hazards and guardians, so you must build a strong team, prepare your expeditions, gather resources and face formidable opponents. It is first of all an adventure of exploration, discovery and strategy.
+
+**Coming soon: v4.0.3.** Version 4.1 changed the structure of the bag and its related data, so older saves are not compatible with it. The hack's developer keeps 4.0.3 available so players who already started can finish their adventure. A French translation for 4.0.3 is planned (no date yet); it will be announced in Discussions and in the releases.
 
 **Credits:** the Pokémon Odyssey team for the original hack (find the creator, Paco Scarso, and his projects on [his link page](https://linktr.ee/pacoscarso)); French translation by Shadowix84.
 
