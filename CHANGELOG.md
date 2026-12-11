@@ -3,6 +3,11 @@
 Toutes les versions de la traduction française de **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)**.
 Chaque patch FR s'applique directement sur la ROM Pokémon Odyssey v4.1.1 (EXPANDED BAG), obtenue en appliquant le patch `.ups` du hack sur Rouge Feu. Les patchs sont dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
 
+## FR4.1.38
+
+**Corrigé**
+- Menu des quêtes : 13 descriptions plus larges que la liste (environ 184 pixels) étaient coupées à droite ; elles sont raccourcies ou recoupées pour tenir en entier (issue #11) : Balignon, ambre des grottes, Écrémeuh, Terhal, Yanma, Tarsal, Corayon, Gloupti, marchandises des pirates, Grotte Azur, fleurs et baies du Club Krabby, petit ami de la Sixième Strate
+
 ## FR4.1.37
 
 **Corrigé**

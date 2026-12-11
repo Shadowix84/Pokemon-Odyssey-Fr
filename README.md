@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest"><img src="https://img.shields.io/badge/patch-FR4.1.37-2ea043" alt="Dernière version du patch"></a>
+  <a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest"><img src="https://img.shields.io/badge/patch-FR4.1.38-2ea043" alt="Dernière version du patch"></a>
   <img src="https://img.shields.io/badge/traduction-compl%C3%A8te-brightgreen" alt="Traduction complète">
   <img src="https://img.shields.io/badge/ROM-v4.1.1%20Expanded%20Bag-1f6feb" alt="ROM d'origine : v4.1.1 Expanded Bag">
 </p>
@@ -75,8 +75,8 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 
 ## Statut
 
-- **Traduction complète** : FR4.1.37, pour Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG), base Rouge Feu anglaise (« 1636 - Pokémon Fire Red (U)(Squirrels) »)
-- Dans le menu principal, « Continue v4.1.1 » devient « Continuer v4.1.37 »
+- **Traduction complète** : FR4.1.38, pour Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG), base Rouge Feu anglaise (« 1636 - Pokémon Fire Red (U)(Squirrels) »)
+- Dans le menu principal, « Continue v4.1.1 » devient « Continuer v4.1.38 »
 - Chaque version passe des contrôles automatiques avant d'être publiée : relecture de la ROM, tests sur émulateur (démarrage, combats, montée de niveau, parties au hasard) et recherche des textes restés en anglais
 
 > 🔜 **À venir : compatibilité avec la v4.0.3.** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc plus compatibles avec cette version. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. Une version française pour la 4.0.3 est prévue, sans date pour l'instant : les annonces seront publiées dans les [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) et dans les [releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
@@ -111,7 +111,7 @@ Il faut appliquer **deux patchs**, l'un après l'autre : d'abord celui du hack (
 
    Tu obtiens un dossier avec des instructions en anglais (`HOW_TO_PLAY.txt`) et le patch `Odyssey.ups`.
 3. **Applique le patch du hack** avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) : dans *ROM file*, choisis `Pokémon Fire Red (U)(Squirrels).gba` ; dans *Patch file*, choisis `Odyssey.ups` ; puis clique sur *Apply patch*. Tu obtiens **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)**, en anglais. [Vérifie](#vérifier-ta-rom) ses empreintes : le site les affiche.
-4. **Télécharge le patch FR** (`Odyssey_patch_FR4.1.37.bps`) dans la section [Releases](../../releases) de ce dépôt.
+4. **Télécharge le patch FR** (`Odyssey_patch_FR4.1.38.bps`) dans la section [Releases](../../releases) de ce dépôt.
 5. **Applique le patch FR** avec Rom Patcher JS : choisis cette fois la ROM obtenue à l'étape 3, puis le patch `.bps`.
 6. Lance la ROM obtenue sur émulateur ou console.
 
@@ -159,7 +159,7 @@ Non. Chaque patch FR s'applique directement sur la ROM Odyssey v4.1.1 (EXPANDED 
 <details>
 <summary><b>Ma sauvegarde de la version anglaise marche-t-elle ?</b></summary>
 
-La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 devrait fonctionner. Fais quand même une copie de ton fichier de sauvegarde avant. Pour que l'émulateur la retrouve, donne-lui le même nom que la nouvelle ROM (par exemple `Pokémon Odyssey COMPLETE FR4.1.37 EXPANDED BAG.sav`). Les noms que tu as déjà saisis (ton personnage, les surnoms de tes Pokémon) restent tels quels.
+La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 devrait fonctionner. Fais quand même une copie de ton fichier de sauvegarde avant. Pour que l'émulateur la retrouve, donne-lui le même nom que la nouvelle ROM (par exemple `Pokémon Odyssey COMPLETE FR4.1.38 EXPANDED BAG.sav`). Les noms que tu as déjà saisis (ton personnage, les surnoms de tes Pokémon) restent tels quels.
 </details>
 
 <details>
@@ -226,6 +226,7 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 
 | Version | Contenu |
 |---|---|
+| FR4.1.38 | Menu des quêtes : 13 descriptions raccourcies pour ne plus être coupées à droite (Balignon, ambre, Écrémeuh…) (issue #11) |
 | FR4.1.37 | Relecture complète : écran titre (« Options », « Pokédex : », « Strate : »), sbires de la TEAM ROCKET nommés « SBIRE » comme dans Rouge Feu, quelques mots corrigés |
 | FR4.1.36 (regroupe FR4.1.35) | Étiquettes en images traduites : écran Résumé (NOM, OBJET, ATTAQUE, VITESSE…), icônes de type (FEU, EAU, PLANTE…), carte de dresseur (No ID, STRATES) ; en combat, « Que doit faire … ? » sur deux lignes |
 | FR4.1.34 | Libellés de menu vérifiés à l'écran ; 4 textes raccourcis car coupés ou trop larges (aide de la page Capacités du résumé, quête du sanglier, messages du PC) |
@@ -264,7 +265,7 @@ Tout passe par les **[issues GitHub](https://github.com/Shadowix84/Pokemon-Odyss
 - **Signaler un bug ou une faute** : texte coupé, en anglais, faute, jeu figé, patch qui ne s'applique pas ;
 - **Proposer une meilleure traduction** : une formulation plus juste ou plus naturelle.
 
-Indique ta version (ex. FR4.1.37), l'endroit dans le jeu et, si possible, une capture d'écran. S'il manque une information, je te la demande dans l'issue : sans réponse sous 14 jours, elle est fermée automatiquement (tu peux la rouvrir à tout moment). Pour aider autrement (tester une version, par exemple), lis le [guide de contribution](CONTRIBUTING.md).
+Indique ta version (ex. FR4.1.38), l'endroit dans le jeu et, si possible, une capture d'écran. S'il manque une information, je te la demande dans l'issue : sans réponse sous 14 jours, elle est fermée automatiquement (tu peux la rouvrir à tout moment). Pour aider autrement (tester une version, par exemple), lis le [guide de contribution](CONTRIBUTING.md).
 
 ## Questions et discussions
 
