@@ -1,0 +1,25 @@
+# Ferme les anciennes annonces de release dans les Discussions : seule la plus récente reste ouverte.
+# Se fait déjà tout seul à chaque « Publier une release » ; ce lancement manuel sert à faire le ménage une fois
+# (onglet Actions → « Fermer les anciennes annonces » → Run workflow).
+# Seules les annonces dont le titre commence par « Odyssey FR » (créées par la publication) sont concernées :
+# les annonces écrites à la main ne sont pas touchées.
+name: Fermer les anciennes annonces
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  discussions: write
+
+jobs:
+  fermer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+      - name: Fermer les anciennes annonces
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: bash .github/scripts/fermer_anciennes_annonces.sh
