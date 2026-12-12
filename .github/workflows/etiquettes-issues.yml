@@ -43,7 +43,7 @@ jobs:
           <!-- infos-manquantes -->
           Merci pour ton signalement ! Pour que je puisse trouver le problème, il me manque quelques informations :
 
-          - **ta version** : elle s'affiche dans le menu principal, à côté de « Continuer » (ex. v4.1.37) ;
+          - **ta version** : elle s'affiche dans le menu principal, à côté de « Continuer » (ex. v4.1.39), et dis si ta ROM est la v4.1.1 ou la v4.0.3 ;
           - **l'endroit exact** dans le jeu : lieu, personnage, menu ou combat ;
           - si possible, **une capture d'écran** (glisse l'image dans ta réponse).
 
@@ -60,7 +60,7 @@ jobs:
 
           **Pour régler ça :**
           1. Vérifie ta ROM avec les empreintes de la section [Vérifier ta ROM](${ROM}) du README ;
-          2. Applique le patch FR sur la bonne ROM (Odyssey v4.1.1), puis relance le jeu.
+          2. Applique le patch FR sur la bonne ROM : le patch `_v4.1.1` sur la ROM Odyssey v4.1.1, le patch `_v4.0.3` sur la ROM Odyssey v4.0.3 (ils ne sont pas interchangeables), puis relance le jeu.
 
           Je ferme cette issue. Si le problème est toujours là avec la bonne ROM, rouvre-la en le précisant.
 

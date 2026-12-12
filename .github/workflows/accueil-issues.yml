@@ -38,6 +38,12 @@ jobs:
             gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=$ETIQ" > /dev/null
             echo "#$NUM : étiquette « $ETIQ » posée d'après le formulaire" >> "$GITHUB_STEP_SUMMARY"
           fi
+          # version du hack choisie dans le formulaire : étiquette v4.1.1 ou v4.0.3 (rien si « Je ne sais pas »)
+          ROMV=$(printf '%s' "$CORPS" | python3 -c "import re,sys; m=re.search(r'### Ta version du hack \(ROM\)\s+v(4\.[01]\.[13])', sys.stdin.read()); print('v'+m.group(1) if m else '')")
+          if [ -n "$ROMV" ]; then
+            gh api "repos/$REPO/issues/$NUM/labels" -f "labels[]=$ROMV" > /dev/null
+            echo "#$NUM : étiquette « $ROMV » posée d'après le formulaire" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Répondre à la nouvelle issue
         env:
@@ -65,7 +71,7 @@ jobs:
           Ton issue est bien reçue et **en cours de traitement** : je vérifie le problème dans la version indiquée, puis je te réponds ici.
 
           En attendant, vérifie que :
-          - le patch FR a été appliqué sur la ROM Odyssey v4.1.1 indiquée dans le README (les empreintes sont [ici](${README})) ;
+          - le patch FR (`_v4.1.1` ou `_v4.0.3`) a été appliqué sur la ROM Odyssey correspondante indiquée dans le README (les empreintes sont [ici](${README})) ;
           - ta version (« Continuer v4.x.x » dans le menu principal) et l'endroit dans le jeu sont bien indiqués.
 
           Tu recevras un nouveau message dès que ce sera corrigé.

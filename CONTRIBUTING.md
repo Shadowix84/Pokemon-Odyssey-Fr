@@ -8,6 +8,7 @@ Ouvre une issue avec le formulaire **[Signaler un bug ou une faute](https://gith
 
 Un bon signalement contient :
 - ta version (elle s'affiche dans le menu principal : « Continuer v4.1.x » correspond à la version FR4.1.x) ;
+- ta ROM : v4.1.1 (EXPANDED BAG) ou v4.0.3 (Savefile Compatibility), car chaque release contient un patch pour chacune ;
 - l'endroit exact dans le jeu (lieu, personnage, menu ou combat) ;
 - le texte tel qu'il s'affiche ;
 - une capture d'écran, si possible.
@@ -29,9 +30,10 @@ Garde aussi en tête que la place à l'écran est limitée : une proposition plu
 
 ## 3. Tester la dernière version
 
-Chaque version est testée automatiquement sur émulateur, mais rien ne remplace une vraie partie. Ce qui aide le plus :
+Chaque version est testée automatiquement sur émulateur, mais rien ne remplace une vraie partie. Chaque release contient deux patchs (v4.1.1 et v4.0.3) : une partie avec la **v4.0.3** est très utile, car c'est la plus récemment traduite. Ce qui aide le plus :
 
-- [ ] Le menu principal affiche le bon numéro de version (« Continuer v4.1.x » pour la version FR4.1.x)
+- [ ] Le menu principal affiche le bon numéro de version (« Continuer v4.1.x » pour la version FR4.1.x, avec le patch de ta ROM)
+- [ ] Pour la v4.0.3 : ta sauvegarde existante se charge, le sac s'ouvre, et les textes du Pokédex du PROF. CHEN s'affichent en entier
 - [ ] Les **libellés de menu** ne sont pas coupés (équipe, SAC, PC, options, quêtes)
 - [ ] Les **dialogues** de ta zone actuelle s'affichent en entier, sans texte en anglais
 - [ ] Les points « Nouveautés » de la [dernière release](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest) fonctionnent
