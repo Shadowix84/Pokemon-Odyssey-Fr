@@ -2,13 +2,13 @@
 
 Avant une publication, Claude dépose ici un dossier `FR4.x.x/` avec ce qu'il faut pour publier la version :
 
-- `Odyssey_patch_FR4.x.x.bps` : le patch ;
+- `Odyssey_patch_FR4.x.x_v4.1.1.bps` et `Odyssey_patch_FR4.x.x_v4.0.3.bps` : les deux patchs (un par version du hack, **les deux sont obligatoires**) ;
 - `release.md` : le texte de la release ;
 - `README.md`, `CHANGELOG.md`, `CONTRIBUTING.md` (facultatifs) : les nouvelles versions de ces pages, copiées à la racine du dépôt au moment de la publication.
 
 Pour publier : onglet **Actions** → **Publier une release** → **Run workflow** → taper la version (ex. `FR4.1.34`) → **Run workflow**.
 
-En un seul clic : la page d'accueil (README) et le journal des modifications sont mis à jour, la release est créée avec le tag `FR4.x.x`, le titre « Odyssey FR4.x.x », le texte et le patch joint, et marquée « Latest ». Le dossier est ensuite supprimé : tout est dans la release, et l'historique git garde une trace.
+En un seul clic : la page d'accueil (README) et le journal des modifications sont mis à jour, la release est créée avec le tag `FR4.x.x`, le titre « Odyssey FR4.x.x », le texte et les deux patchs joints, et marquée « Latest ». Le dossier est ensuite supprimé : tout est dans la release, et l'historique git garde une trace.
 
 Le patch à télécharger pour jouer est toujours dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
 

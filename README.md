@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 - [Captures d'écran](#captures-décran)
 - [Statut](#statut)
 - [Ce qui est traduit](#ce-qui-est-traduit)
-- [Comment jouer](#comment-jouer)
+- [Comment jouer](#comment-jouer) (v4.1.1, puis [v4.0.3](#jouer-la-version-v403))
 - [Vérifier ta ROM](#vérifier-ta-rom)
 - [Questions fréquentes](#questions-fréquentes)
 - [Choix de traduction](#choix-de-traduction)
@@ -164,19 +164,19 @@ Compare le résultat avec le SHA-1 du tableau.
 <details>
 <summary><b>Le patch refuse de s'appliquer</b></summary>
 
-Ta ROM n'est probablement pas la bonne : compare ses empreintes avec celles de la section [Vérifier ta ROM](#vérifier-ta-rom). Vérifie aussi l'ordre : le patch `.ups` du hack s'applique sur Rouge Feu, puis le patch FR `.bps` sur la ROM Odyssey obtenue, sans aucun autre patch.
+Ta ROM n'est probablement pas la bonne : compare ses empreintes avec celles de la section [Vérifier ta ROM](#vérifier-ta-rom). Vérifie aussi l'ordre : le patch `.ups` du hack s'applique sur Rouge Feu, puis le patch FR `.bps` sur la ROM Odyssey obtenue, sans aucun autre patch. Et prends le bon patch FR : `_v4.1.1` pour la ROM v4.1.1, `_v4.0.3` pour la ROM v4.0.3 (le mauvais est refusé).
 </details>
 
 <details>
 <summary><b>Faut-il appliquer les patchs précédents d'abord ?</b></summary>
 
-Non. Chaque patch FR s'applique directement sur la ROM Odyssey v4.1.1 (EXPANDED BAG). Prends simplement le plus récent.
+Non. Chaque patch FR s'applique directement sur la ROM Odyssey correspondante (`_v4.1.1` sur la v4.1.1, `_v4.0.3` sur la v4.0.3). Prends simplement le plus récent.
 </details>
 
 <details>
 <summary><b>Ma sauvegarde de la version anglaise marche-t-elle ?</b></summary>
 
-La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 devrait fonctionner. Fais quand même une copie de ton fichier de sauvegarde avant. Pour que l'émulateur la retrouve, donne-lui le même nom que la nouvelle ROM (par exemple `Pokémon Odyssey COMPLETE FR4.1.38 EXPANDED BAG.sav`). Les noms que tu as déjà saisis (ton personnage, les surnoms de tes Pokémon) restent tels quels.
+La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 (ou de la v4.0.3, avec le patch `_v4.0.3`) devrait fonctionner. Fais quand même une copie de ton fichier de sauvegarde avant. Pour que l'émulateur la retrouve, donne-lui le même nom que la nouvelle ROM (par exemple `Pokémon Odyssey COMPLETE FR4.1.39 EXPANDED BAG.sav`). Les noms que tu as déjà saisis (ton personnage, les surnoms de tes Pokémon) restent tels quels.
 </details>
 
 <details>
