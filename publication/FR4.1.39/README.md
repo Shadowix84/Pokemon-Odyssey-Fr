@@ -3,15 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest"><img src="https://img.shields.io/badge/patch-FR4.1.38-2ea043" alt="Dernière version du patch"></a>
+  <a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest"><img src="https://img.shields.io/badge/patch-FR4.1.39-2ea043" alt="Dernière version du patch"></a>
   <img src="https://img.shields.io/badge/traduction-compl%C3%A8te-brightgreen" alt="Traduction complète">
-  <a href="https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/tag/FR4.0.4"><img src="https://img.shields.io/badge/version%204.0.3-FR4.0.4-2ea043" alt="Version pour la v4.0.3 : FR4.0.4"></a>
   <img src="https://img.shields.io/badge/ROM-v4.1.1%20%2F%20v4.0.3-1f6feb" alt="ROMs d'origine : v4.1.1 Expanded Bag ou v4.0.3">
 </p>
 
 # Pokémon Odyssey – Traduction française
 
-Traduction française non officielle de la ROM hack GBA **Pokémon Odyssey COMPLETE**, en **deux versions** : **v4.1.1 (EXPANDED BAG)** et **v4.0.3 (compatible avec les anciennes sauvegardes)**. Une aventure dans le Labyrinthe d'Yggdrasil et ses huit Strates, sur une base Pokémon Rouge Feu.
+Traduction française non officielle de la ROM hack GBA **Pokémon Odyssey COMPLETE**, pour ses **deux versions** : **v4.1.1 (EXPANDED BAG)** et **v4.0.3 (Savefile Compatibility)**. Chaque release contient un patch pour chacune. Une aventure dans le Labyrinthe d'Yggdrasil et ses huit Strates, sur une base Pokémon Rouge Feu.
 
 > **[⬇ Télécharger le dernier patch](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest)** · [Comment jouer](#comment-jouer) · [Signaler un bug](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) · 💬 [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) · 🇬🇧 [In English](#in-english)
 
@@ -76,14 +75,12 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 
 ## Statut
 
-- **Deux versions du hack sont traduites**, choisis celle qui correspond à ta sauvegarde :
-  - **v4.1.1 (EXPANDED BAG)** : patchs **FR4.1.x**, le plus récent est FR4.1.38 (c'est le « dernier patch » des releases)
-  - **v4.0.3 (Savefile Compatibility)** : patchs **FR4.0.x**, premier patch FR4.0.4
-- **Traduction complète** : FR4.1.38, pour Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG), base Rouge Feu anglaise (« 1636 - Pokémon Fire Red (U)(Squirrels) »)
-- Dans le menu principal, « Continue v4.1.1 » devient « Continuer v4.1.38 »
+- **Traduction complète** : FR4.1.39, pour Pokémon Odyssey COMPLETE **v4.1.1 (EXPANDED BAG)** et **v4.0.3 (Savefile Compatibility)**, base Rouge Feu anglaise (« 1636 - Pokémon Fire Red (U)(Squirrels) »)
+- **Chaque release contient deux patchs**, `…_v4.1.1.bps` et `…_v4.0.3.bps` : prends celui qui correspond à ta ROM et à ta sauvegarde
+- Dans le menu principal, « Continue v4.1.1 » (ou « Continue v4.0.3 ») devient « Continuer v4.1.39 »
 - Chaque version passe des contrôles automatiques avant d'être publiée : relecture de la ROM, tests sur émulateur (démarrage, combats, montée de niveau, parties au hasard) et recherche des textes restés en anglais
 
-> ✅ **Nouveau : la v4.0.3 est traduite (FR4.0.4).** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc pas compatibles avec la 4.1.x. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. Si ta partie est en 4.0.3, prends le patch **FR4.0.4** (voir [Comment jouer](#comment-jouer)). La traduction de la 4.0.3 est celle de la 4.1.x, avec les textes propres à la 4.0.3 (par exemple les cadeaux du PROF. CHEN au Pokédex). Dans le menu principal, « Continue v4.0.3 » devient « Continuer v4.0.4 ». Cette version vient d'être publiée : signale tout problème dans les [issues](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose).
+> ✅ **La v4.0.3 est traduite.** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc pas compatibles avec la 4.1.x. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. **Si ta partie est en v4.0.3, prends le patch `_v4.0.3.bps`** (voir [Jouer la version v4.0.3](#jouer-la-version-v403)). Cette version de la traduction est toute nouvelle : signale tout problème dans les [issues](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose).
 
 > ⚠️ **Les versions avant FR4.1.30 ont des bugs** (le jeu peut se figer quand un Pokémon hors combat monte de niveau). Mets à jour : ta sauvegarde reste compatible. Détail dans [Versions à éviter](#versions-à-éviter).
 
@@ -105,7 +102,7 @@ Le détail, version par version, est dans le [journal des modifications](CHANGEL
 
 ## Comment jouer
 
-> **Quelle version ?** Une partie commencée en **v4.0.3** se continue avec **FR4.0.4** : va directement à la [section v4.0.3](#jouer-la-version-v403-fr404). Sinon, ou pour une nouvelle partie, suis les étapes ci-dessous (v4.1.1, patchs FR4.1.x).
+> **Quelle version ?** Une partie commencée en **v4.0.3** se continue avec le patch `_v4.0.3.bps` : va à [Jouer la version v4.0.3](#jouer-la-version-v403). Sinon, et pour une nouvelle partie, suis les étapes ci-dessous (v4.1.1, patch `_v4.1.1.bps`).
 
 Il faut appliquer **deux patchs**, l'un après l'autre : d'abord celui du hack (en anglais), puis celui de la traduction.
 
@@ -117,7 +114,7 @@ Il faut appliquer **deux patchs**, l'un après l'autre : d'abord celui du hack (
 
    Tu obtiens un dossier avec des instructions en anglais (`HOW_TO_PLAY.txt`) et le patch `Odyssey.ups`.
 3. **Applique le patch du hack** avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) : dans *ROM file*, choisis `Pokémon Fire Red (U)(Squirrels).gba` ; dans *Patch file*, choisis `Odyssey.ups` ; puis clique sur *Apply patch*. Tu obtiens **Pokémon Odyssey COMPLETE v4.1.1 (EXPANDED BAG)**, en anglais. [Vérifie](#vérifier-ta-rom) ses empreintes : le site les affiche.
-4. **Télécharge le patch FR** (`Odyssey_patch_FR4.1.38.bps`) dans la section [Releases](../../releases) de ce dépôt.
+4. **Télécharge le patch FR** de la v4.1.1 (`Odyssey_patch_FR4.1.39_v4.1.1.bps`) dans la section [Releases](../../releases) de ce dépôt.
 5. **Applique le patch FR** avec Rom Patcher JS : choisis cette fois la ROM obtenue à l'étape 3, puis le patch `.bps`.
 6. Lance la ROM obtenue sur émulateur ou console.
 
@@ -127,17 +124,17 @@ Il faut appliquer **deux patchs**, l'un après l'autre : d'abord celui du hack (
 >
 > Le patch FR s'applique sur la ROM Odyssey v4.1.1 (EXPANDED BAG) obtenue à l'étape 3 : inutile d'appliquer les versions FR précédentes avant.
 
-### Jouer la version v4.0.3 (FR4.0.4)
+### Jouer la version v4.0.3
 
 Même méthode, avec le hack v4.0.3 « Savefile Compatibility » :
 
 1. Prends la même ROM de **Pokémon Rouge Feu** anglaise « 1636 - Pokémon Fire Red (U)(Squirrels) » (étape 1 ci-dessus).
 2. **Télécharge le hack Pokémon Odyssey COMPLETE v4.0.3**, au choix : [MediaFire](https://www.mediafire.com/file/1tfmczix0f2ptzr/Pokemon_Odyssey_-_Beta_3.0.zip/file) ou [Mega](https://mega.nz/file/hQxXiB7D#eoXQlE58TKxMcU8i2tDLXT8uKetokw5MLBZLuATO5Zw). Tu obtiens un dossier avec `HOW TO PLAY.txt` et le patch `Pokemon Odyssey.ups`.
 3. Avec [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), applique `Pokemon Odyssey.ups` sur la ROM Rouge Feu. Tu obtiens **Pokémon Odyssey COMPLETE v4.0.3**, en anglais (CRC32 `B7F7E873`, voir [Vérifier ta ROM](#vérifier-ta-rom)).
-4. Télécharge `Odyssey_patch_FR4.0.4.bps` dans la [release FR4.0.4](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/tag/FR4.0.4) et applique-le sur la ROM de l'étape 3.
+4. Télécharge `Odyssey_patch_FR4.1.39_v4.0.3.bps` dans la [dernière release](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest) et applique-le sur la ROM de l'étape 3.
 5. Donne à ta sauvegarde le même nom que la nouvelle ROM pour que l'émulateur la retrouve, après en avoir fait une copie.
 
-> **N'applique jamais un patch FR4.1.x sur la ROM v4.0.3, ni l'inverse** : le patch refusera de s'appliquer.
+> **Chaque patch ne marche que sur sa ROM** : `_v4.0.3.bps` sur la ROM v4.0.3, `_v4.1.1.bps` sur la ROM v4.1.1. Le mauvais patch refuse de s'appliquer.
 
 ## Vérifier ta ROM
 
@@ -149,7 +146,7 @@ Chaque patch ne fonctionne que sur une ROM exacte. Pour vérifier la tienne, ouv
 | CRC32 | `DD88761C` | `6C5EE1B2` |
 | SHA-1 | `41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc` | `8745ddbdbfadf6abaf66de4e9055923b62eb4668` |
 
-Pour la **v4.0.3** (avant le patch FR4.0.4) : taille 32 Mo (33 554 432 octets), CRC32 `B7F7E873`, SHA-1 `b122ec595fdc6a698b6c27db82ae8705c9f9ef7b`.
+Pour la **v4.0.3** (avant le patch FR) : taille 32 Mo (33 554 432 octets), CRC32 `B7F7E873`, SHA-1 `b122ec595fdc6a698b6c27db82ae8705c9f9ef7b`.
 
 Si ta valeur est différente, ce n'est pas la bonne ROM : pour Rouge Feu, il faut la version anglaise « 1636 - Pokémon Fire Red (U)(Squirrels) », pas la version française ; pour Odyssey, refais l'étape 3 à partir de cette ROM Rouge Feu.
 
@@ -185,7 +182,7 @@ La traduction ne modifie que les textes du jeu : une sauvegarde de la v4.1.1 dev
 <details>
 <summary><b>Et ma sauvegarde de la v4.0.3 ?</b></summary>
 
-Elle n'est pas compatible avec la v4.1.x : la version 4.1 a modifié la structure du sac et des données associées. Si tu as commencé ton aventure en 4.0.3, termine-la dans cette version (le développeur la conserve pour cela) avec le patch **FR4.0.4**, qui ne touche pas à la sauvegarde : fais quand même une copie de ton fichier avant, et donne-lui le même nom que la nouvelle ROM.
+Elle n'est pas compatible avec la v4.1.x : la version 4.1 a modifié la structure du sac et des données associées. Si tu as commencé ton aventure en 4.0.3, termine-la dans cette version (le développeur la conserve pour cela) avec le patch **`_v4.0.3.bps`** de la dernière release : il ne touche pas à la sauvegarde. Fais quand même une copie de ton fichier avant, et donne-lui le même nom que la nouvelle ROM.
 </details>
 
 <details>
@@ -242,18 +239,13 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 
 ## Historique des versions
 
-**Version v4.0.3 (FR4.0.x)**
-
-| Version | Contenu |
-|---|---|
-| FR4.0.4 | Première traduction de la v4.0.3 : même traduction que la FR4.1.38, plus les textes propres à la 4.0.3 (cadeaux du PROF. CHEN au Pokédex, description de Soin). Contrôles automatiques complets ; test en jeu en cours |
-
-**Version v4.1.1 (FR4.1.x)**
+À partir de FR4.1.39, chaque version contient **deux patchs** : un pour la v4.1.1 et un pour la v4.0.3.
 
 ⚠️ = version avec des bugs, corrigés dans FR4.1.30 (voir [Versions à éviter](#versions-à-éviter)).
 
 | Version | Contenu |
 |---|---|
+| FR4.1.39 | **La v4.0.3 est traduite** : chaque release contient maintenant un patch pour la v4.1.1 et un pour la v4.0.3 (textes propres à la 4.0.3 : cadeaux du PROF. CHEN au Pokédex, description de Soin) ; test en jeu de la v4.0.3 en cours |
 | FR4.1.38 | Menu des quêtes : 13 descriptions raccourcies pour ne plus être coupées à droite (Balignon, ambre, Écrémeuh…) (issue #11) |
 | FR4.1.37 | Relecture complète : écran titre (« Options », « Pokédex : », « Strate : »), sbires de la TEAM ROCKET nommés « SBIRE » comme dans Rouge Feu, quelques mots corrigés |
 | FR4.1.36 (regroupe FR4.1.35) | Étiquettes en images traduites : écran Résumé (NOM, OBJET, ATTAQUE, VITESSE…), icônes de type (FEU, EAU, PLANTE…), carte de dresseur (No ID, STRATES) ; en combat, « Que doit faire … ? » sur deux lignes |
@@ -293,7 +285,7 @@ Tout passe par les **[issues GitHub](https://github.com/Shadowix84/Pokemon-Odyss
 - **Signaler un bug ou une faute** : texte coupé, en anglais, faute, jeu figé, patch qui ne s'applique pas ;
 - **Proposer une meilleure traduction** : une formulation plus juste ou plus naturelle.
 
-Indique ta version (ex. FR4.1.38), l'endroit dans le jeu et, si possible, une capture d'écran. S'il manque une information, je te la demande dans l'issue : sans réponse sous 14 jours, elle est fermée automatiquement (tu peux la rouvrir à tout moment). Pour aider autrement (tester une version, par exemple), lis le [guide de contribution](CONTRIBUTING.md).
+Indique ta version (ex. FR4.1.39), l'endroit dans le jeu et, si possible, une capture d'écran. S'il manque une information, je te la demande dans l'issue : sans réponse sous 14 jours, elle est fermée automatiquement (tu peux la rouvrir à tout moment). Pour aider autrement (tester une version, par exemple), lis le [guide de contribution](CONTRIBUTING.md).
 
 ## Questions et discussions
 
@@ -312,22 +304,22 @@ Les bugs et les fautes, eux, se signalent dans les [issues](https://github.com/S
 
 ## In English
 
-**What is this?** ([trailer](#bande-annonce)) An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Odyssey COMPLETE**, available for **v4.1.1 (EXPANDED BAG)** and for **v4.0.3 (Savefile Compatibility)**, based on Pokémon FireRed. The translation is complete: names, menus, battle messages, descriptions, all of the story dialogue, the Pokédex, event scripts and the credits are in French.
+**What is this?** ([trailer](#bande-annonce)) An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Odyssey COMPLETE**, for **v4.1.1 (EXPANDED BAG)** and **v4.0.3 (Savefile Compatibility)**, based on Pokémon FireRed. Every release contains one patch for each version. The translation is complete: names, menus, battle messages, descriptions, all of the story dialogue, the Pokédex, event scripts and the credits are in French.
 
 **Versions before FR4.1.30 have bugs** (the game can freeze when a party Pokémon that did not battle levels up). Always use the latest patch: save files are compatible.
 
 **How to play**
 1. Start from your own English **"1636 - Pokémon Fire Red (U)(Squirrels)"** ROM (CRC32 `DD88761C`).
 2. Download Pokémon Odyssey v4.1.1 EXPANDED BAG (links in [Comment jouer](#comment-jouer)): it comes as a folder with `HOW_TO_PLAY.txt` and the `Odyssey.ups` patch. Apply that `.ups` patch to FireRed with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). The result should have CRC32 `6C5EE1B2`.
-3. Download the latest French `.bps` patch from the [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest), apply it to the Odyssey ROM from step 2, then play on any GBA emulator or handheld.
+3. Download the latest release and take the French `.bps` patch that ends in `_v4.1.1` (or `_v4.0.3` if your save is from v4.0.3, see below), apply it to the Odyssey ROM from step 2, then play on any GBA emulator or handheld.
 
-No ROM is distributed here, only the translation patch. Each FR4.1.x patch applies directly to the Odyssey v4.1.1 EXPANDED BAG ROM.
+No ROM is distributed here, only the translation patch. Each patch applies directly to the matching Odyssey ROM only.
 
 **Bugs and feedback:** open an [issue](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) (English is fine). Questions are welcome in the [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions).
 
 **About the game.** Welcome to Talrega, a mysterious island whose fate is tied to a huge labyrinth: Yggdrasil's Labyrinth. Forget the eight Gyms: you play Nyx, a young adventurer who joins an explorers' guild to uncover the secrets of a gigantic underground labyrinth buried under a desert and made of eight levels called Strata. Each level has its own creatures, hazards and guardians, so you must build a strong team, prepare your expeditions, gather resources and face formidable opponents. It is first of all an adventure of exploration, discovery and strategy.
 
-**Playing v4.0.3 (older saves):** v4.1 changed the structure of the bag, so v4.0.3 saves do not work with v4.1.x. If your save is from v4.0.3, use the **FR4.0.4** patch from its [release](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/tag/FR4.0.4): apply the hack's `Pokemon Odyssey.ups` to FireRed (the result should have CRC32 `B7F7E873`), then apply `Odyssey_patch_FR4.0.4.bps` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). Download links for the v4.0.3 hack are in [Comment jouer](#jouer-la-version-v403-fr404). Never apply an FR4.1.x patch to the v4.0.3 ROM, or the reverse.
+**Playing v4.0.3 (older saves):** v4.1 changed the structure of the bag, so v4.0.3 saves do not work with v4.1.x. If your save is from v4.0.3, use the `_v4.0.3.bps` patch of the latest [release](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest): apply the hack's `Pokemon Odyssey.ups` to FireRed (the result should have CRC32 `B7F7E873`), then apply the patch with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). Download links for the v4.0.3 hack are in [Comment jouer](#jouer-la-version-v403). Each patch only works on its own ROM.
 
 **Credits:** the Pokémon Odyssey team for the original hack (find the creator, Paco Scarso, and his projects on [his link page](https://linktr.ee/pacoscarso)); French translation by Shadowix84.
 
