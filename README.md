@@ -80,7 +80,7 @@ https://github.com/user-attachments/assets/c2723257-0b94-410f-9727-5ebd34b2df4e
 - Dans le menu principal, « Continue v4.1.1 » (ou « Continue v4.0.3 ») devient « Continuer v4.1.39 »
 - Chaque version passe des contrôles automatiques avant d'être publiée : relecture de la ROM, tests sur émulateur (démarrage, combats, montée de niveau, parties au hasard) et recherche des textes restés en anglais
 
-> ✅ **La v4.0.3 est traduite.** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc pas compatibles avec la 4.1.x. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. **Si ta partie est en v4.0.3, prends le patch `_v4.0.3.bps`** (voir [Jouer la version v4.0.3](#jouer-la-version-v403)). Cette version de la traduction est toute nouvelle : signale tout problème dans les [issues](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose).
+> ✅ **La v4.0.3 est traduite.** Le passage à la version 4.1 a modifié la structure du sac et des données associées : les anciennes sauvegardes ne sont donc pas compatibles avec la 4.1.x. Le développeur du hack conserve la 4.0.3 pour que les joueurs qui ont déjà commencé leur aventure puissent la terminer sans perdre leur progression. **Si ta partie est en v4.0.3, prends le patch `_v4.0.3.bps`** (voir [Jouer la version v4.0.3](#jouer-la-version-v403)). Elle a été testée en jeu sur une vraie sauvegarde 4.0.3. Si tu repères un problème, signale-le dans les [issues](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose).
 
 > ⚠️ **Les versions avant FR4.1.30 ont des bugs** (le jeu peut se figer quand un Pokémon hors combat monte de niveau). Mets à jour : ta sauvegarde reste compatible. Détail dans [Versions à éviter](#versions-à-éviter).
 
@@ -245,7 +245,7 @@ L'outil de traduction avait modifié par erreur quelques octets qui ne sont pas 
 
 | Version | Contenu |
 |---|---|
-| FR4.1.39 | **La v4.0.3 est traduite** : chaque release contient maintenant un patch pour la v4.1.1 et un pour la v4.0.3 (textes propres à la 4.0.3 : cadeaux du PROF. CHEN au Pokédex, description de Soin) ; test en jeu de la v4.0.3 en cours |
+| FR4.1.39 | **La v4.0.3 est traduite** : chaque release contient maintenant un patch pour la v4.1.1 et un pour la v4.0.3 (textes propres à la 4.0.3 : cadeaux du PROF. CHEN au Pokédex, description de Soin) ; v4.0.3 testée en jeu sur une vraie sauvegarde |
 | FR4.1.38 | Menu des quêtes : 13 descriptions raccourcies pour ne plus être coupées à droite (Balignon, ambre, Écrémeuh…) (issue #11) |
 | FR4.1.37 | Relecture complète : écran titre (« Options », « Pokédex : », « Strate : »), sbires de la TEAM ROCKET nommés « SBIRE » comme dans Rouge Feu, quelques mots corrigés |
 | FR4.1.36 (regroupe FR4.1.35) | Étiquettes en images traduites : écran Résumé (NOM, OBJET, ATTAQUE, VITESSE…), icônes de type (FEU, EAU, PLANTE…), carte de dresseur (No ID, STRATES) ; en combat, « Que doit faire … ? » sur deux lignes |
