@@ -10,6 +10,8 @@ Pour publier : onglet **Actions** → **Publier une release** → **Run workflow
 
 En un seul clic : la page d'accueil (README) et le journal des modifications sont mis à jour, la release est créée avec le tag `FR4.x.x`, le titre « Odyssey FR4.x.x », le texte et les deux patchs joints, et marquée « Latest ». Le dossier est ensuite supprimé : tout est dans la release, et l'historique git garde une trace.
 
+À chaque publication, l'annonce de la nouvelle version est créée dans les Discussions (catégorie « Annonces ») et celles des versions précédentes sont **fermées** (obsolètes) : seule la dernière reste ouverte. Pour faire ce ménage une fois sans publier : onglet **Actions** → **Fermer les anciennes annonces** → **Run workflow**.
+
 Le patch à télécharger pour jouer est toujours dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
 
 ## Issues

@@ -11,6 +11,7 @@
 # Facultatif : avertissement_anciennes_versions.md -> ajouté en haut des anciennes releases listées
 # sur sa 1re ligne (<!-- versions: FR4.1.17 FR4.1.18 -->), avec « ⚠️ bug » dans leur titre.
 # Un marqueur <!-- avert-FRx.y.z --> dans le fichier permet d’avertir à nouveau une release déjà avertie.
+# Les annonces des Discussions des versions précédentes (« Odyssey FR… », catégorie Annonces) sont fermées : seule la dernière reste ouverte.
 # À la fin, le dossier publication/<VERSION> est supprimé : le patch et le texte sont dans la release.
 name: Publier une release
 
@@ -148,6 +149,15 @@ jobs:
           [ -n "$CAT" ] && echo "Annonce publiée dans les Discussions (catégorie « $CAT »)" >> "$GITHUB_STEP_SUMMARY" || true
           echo "### Release publiée : ${{ steps.verif.outputs.titre }}" >> "$GITHUB_STEP_SUMMARY"
           echo "${{ github.server_url }}/${{ github.repository }}/releases/tag/$VERSION" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fermer les anciennes annonces des Discussions
+        # l'annonce de la nouvelle release reste ouverte ; celles des versions précédentes sont fermées (« obsolète »).
+        # Un échec ici ne bloque pas la publication.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: bash .github/scripts/fermer_anciennes_annonces.sh "${{ steps.verif.outputs.titre }}"
 
       - name: Fermer les issues corrigées
         if: steps.issues.outputs.nombre != '0'
