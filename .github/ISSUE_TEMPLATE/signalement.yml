@@ -17,6 +17,17 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: rom
+    attributes:
+      label: Ta version du hack (ROM)
+      description: Celle dont ta partie est issue. Une sauvegarde de la 4.0.3 ne marche pas en 4.1.x.
+      options:
+        - v4.1.1 (EXPANDED BAG), patch _v4.1.1
+        - v4.0.3 (Savefile Compatibility), patch _v4.0.3
+        - Je ne sais pas
+    validations:
+      required: true
+  - type: dropdown
     id: type
     attributes:
       label: Type de problème
@@ -59,5 +70,5 @@ body:
     attributes:
       label: Vérification
       options:
-        - label: J'ai appliqué le patch FR sur la ROM Odyssey v4.1.1 (EXPANDED BAG) obtenue avec le patch .ups du hack, sans autre patch.
+        - label: J'ai appliqué le patch FR qui correspond à ma ROM (v4.1.1 ou v4.0.3) sur la ROM Odyssey obtenue avec le patch .ups du hack, sans autre patch.
           required: true
