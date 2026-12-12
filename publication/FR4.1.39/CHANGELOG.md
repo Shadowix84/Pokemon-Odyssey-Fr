@@ -1,18 +1,15 @@
 # Journal des modifications
 
-Toutes les versions de la traduction française de **Pokémon Odyssey COMPLETE**, en deux lignes : **FR4.1.x** pour la v4.1.1 (EXPANDED BAG) et **FR4.0.x** pour la v4.0.3 (Savefile Compatibility).
-Chaque patch FR s'applique directement sur la ROM Pokémon Odyssey v4.1.1 (EXPANDED BAG), obtenue en appliquant le patch `.ups` du hack sur Rouge Feu. Les patchs sont dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
+Toutes les versions de la traduction française de **Pokémon Odyssey COMPLETE**. À partir de FR4.1.39, chaque version contient **deux patchs** : `_v4.1.1.bps` (hack v4.1.1 EXPANDED BAG) et `_v4.0.3.bps` (hack v4.0.3 Savefile Compatibility). Avant, un seul patch pour la v4.1.1.
+Chaque patch FR s'applique directement sur la ROM Pokémon Odyssey correspondante, obtenue en appliquant le patch `.ups` du hack sur Rouge Feu. Les patchs sont dans les [Releases](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases).
 
-## FR4.0.4
+## FR4.1.39
 
 **Ajouté**
-- Première traduction française de **Pokémon Odyssey COMPLETE v4.0.3 (Savefile Compatibility)**, pour les joueurs dont la sauvegarde date de la 4.0.3 (la 4.1 a changé la structure du sac). La traduction reprend celle de la FR4.1.38, texte par texte.
+- **Traduction de la v4.0.3 (Savefile Compatibility)**, pour les joueurs dont la sauvegarde date de la 4.0.3 (la 4.1 a changé la structure du sac). Chaque release contient maintenant deux patchs : `…_v4.1.1.bps` et `…_v4.0.3.bps`, avec le même numéro de version.
 - Textes propres à la 4.0.3 : cadeaux du PROF. CHEN selon l'avancement du Pokédex (CHERCH'OBJET, PIÈCE RUNE, MULTI EXP, avec un ASSISTANT), message d'échange entre amis, description de Soin et de Lait à boire (« Peut soigner un allié »).
-- Dans le menu principal, « Continue v4.0.3 » devient « Continuer v4.0.4 ».
 
-**Contrôles** : relecture complète de la ROM, audit des 12 234 pointeurs réécrits, 6 tests sur émulateur, scan final sans texte anglais oublié. La sauvegarde n'est pas touchée : seuls les textes changent.
-
-**Reste à faire** : test en jeu sur une vraie sauvegarde 4.0.3.
+**Inchangé** : la traduction de la v4.1.1 est la même que FR4.1.38 (seul le numéro de version affiché change). Le patch v4.0.3 a passé les mêmes contrôles : relecture complète, audit des 12 234 pointeurs, 6 tests sur émulateur, scan final sans texte anglais oublié ; la sauvegarde n'est pas touchée. Le test en jeu sur une vraie sauvegarde 4.0.3 reste à faire.
 
 ## FR4.1.38
 

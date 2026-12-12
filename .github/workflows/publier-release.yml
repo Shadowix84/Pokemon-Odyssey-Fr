@@ -1,9 +1,9 @@
 # Publier une release en un clic : onglet Actions → « Publier une release » → Run workflow → taper la version (ex. FR4.1.6).
 # Les fichiers doivent déjà être dans le dépôt :
-#   publication/<VERSION>/<NOM>_patch_<VERSION>.bps   (le patch)
+#   publication/<VERSION>/<NOM>_patch_<VERSION>_v4.1.1.bps   (le patch pour le hack v4.1.1)
+#   publication/<VERSION>/<NOM>_patch_<VERSION>_v4.0.3.bps   (le patch pour le hack v4.0.3)
+#   (les deux sont obligatoires : chaque release contient un patch pour chaque version du hack)
 #   publication/<VERSION>/release.md                  (le texte de la release)
-# Deux lignes de versions : FR4.1.x (hack v4.1.1) et FR4.0.x (hack v4.0.3). Seule la ligne FR4.1.x devient « Latest »,
-# met à jour le badge « patch » du README et ferme les issues « corrigé – prochaine version » (qui concernent la 4.1.x).
 # Les issues étiquetées « corrigé – prochaine version » sont ajoutées à la rubrique « Corrigé » de la release,
 # puis fermées avec le message « Corrigé dans <VERSION> » et le lien du patch (message 3).
 # Facultatif : README.md, CHANGELOG.md, CONTRIBUTING.md dans le même dossier -> copiés à la racine
@@ -55,11 +55,14 @@ jobs:
             echo "::error::Le dossier $DOSSIER n'existe pas encore : demande d'abord « Mets à jour le GitHub » à Claude (il y dépose le patch et le texte de la release), puis relance."
             exit 1
           fi
-          PATCH=$(ls "$DOSSIER"/*_patch_"$VERSION".bps 2>/dev/null | head -n 1 || true)
-          if [ -z "$PATCH" ]; then
-            echo "::error::Patch introuvable : $DOSSIER/<NOM>_patch_$VERSION.bps"
+          P411=$(ls "$DOSSIER"/*_patch_"$VERSION"_v4.1.1.bps 2>/dev/null | head -n 1 || true)
+          P403=$(ls "$DOSSIER"/*_patch_"$VERSION"_v4.0.3.bps 2>/dev/null | head -n 1 || true)
+          if [ -z "$P411" ] || [ -z "$P403" ]; then
+            echo "::error::Il faut les deux patchs dans $DOSSIER : <NOM>_patch_${VERSION}_v4.1.1.bps et <NOM>_patch_${VERSION}_v4.0.3.bps"
             exit 1
           fi
+          PATCH="$P411"
+          PATCHES="$P411 $P403"
           if [ ! -s "$DOSSIER/release.md" ]; then
             echo "::error::Texte de release introuvable : $DOSSIER/release.md"
             exit 1
@@ -68,8 +71,9 @@ jobs:
             echo "::error::La release ou le tag $VERSION existe déjà : un tag ne se réutilise jamais."
             exit 1
           fi
-          NOM=$(basename "$PATCH" | sed "s/_patch_$VERSION\.bps$//")
+          NOM=$(basename "$PATCH" | sed "s/_patch_${VERSION}_v4.1.1\.bps$//")
           echo "patch=$PATCH" >> "$GITHUB_OUTPUT"
+          echo "patches=$PATCHES" >> "$GITHUB_OUTPUT"
           echo "titre=$NOM $VERSION" >> "$GITHUB_OUTPUT"
           echo "notes=$DOSSIER/release.md" >> "$GITHUB_OUTPUT"
 
@@ -84,7 +88,7 @@ jobs:
             if [ -f "publication/$VERSION/$f" ]; then cp "publication/$VERSION/$f" "$f"; COPIES+=("$f"); fi
           done
           # Badge « patch » : adresse fixe qui contient le numéro de version (pas de cache périmé)
-          if [[ "$VERSION" == FR4.1.* ]] && grep -q 'img.shields.io/badge/patch-' README.md; then
+          if grep -q 'img.shields.io/badge/patch-' README.md; then
             sed -i -E "s#img.shields.io/badge/patch-[^-]+-#img.shields.io/badge/patch-${VERSION}-#" README.md
             [[ " ${COPIES[*]} " == *" README.md "* ]] || COPIES+=("README.md")
           fi
@@ -104,15 +108,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           NOTES: ${{ steps.verif.outputs.notes }}
-          VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          if [[ "${VERSION}" != FR4.1.* ]]; then
-            : > corrigees.tsv   # ligne FR4.0.x : aucune issue de la 4.1.x n'est concernée
-          else
           gh api -X GET "repos/$REPO/issues" -f state=open -f labels="corrigé – prochaine version" -f per_page=100 \
             --jq '.[] | select(.pull_request == null) | "\(.number)\t\(.title)"' > corrigees.tsv
-          fi
           cp "$NOTES" notes.md
           python3 - <<'PY'
           lignes = [l.rstrip('\n').split('\t', 1) for l in open('corrigees.tsv', encoding='utf-8') if l.strip()]
@@ -141,13 +140,11 @@ jobs:
                 | grep -x -m1 -E 'Annonces|Announcements' || true)
           EXTRA=()
           if [ -n "$CAT" ]; then EXTRA=(--discussion-category "$CAT"); fi
-          LATEST=--latest
-          if [[ "$VERSION" != FR4.1.* ]]; then LATEST=--latest=false; fi   # la ligne FR4.0.x ne remplace pas la dernière version FR4.1.x
-          gh release create "$VERSION" "${{ steps.verif.outputs.patch }}" \
+          gh release create "$VERSION" ${{ steps.verif.outputs.patches }} \
             --title "${{ steps.verif.outputs.titre }}" \
             --notes-file notes.md \
             --target "${{ steps.maj.outputs.sha }}" \
-            "$LATEST" "${EXTRA[@]}"
+            --latest "${EXTRA[@]}"
           [ -n "$CAT" ] && echo "Annonce publiée dans les Discussions (catégorie « $CAT »)" >> "$GITHUB_STEP_SUMMARY" || true
           echo "### Release publiée : ${{ steps.verif.outputs.titre }}" >> "$GITHUB_STEP_SUMMARY"
           echo "${{ github.server_url }}/${{ github.repository }}/releases/tag/$VERSION" >> "$GITHUB_STEP_SUMMARY"
