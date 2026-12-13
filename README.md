@@ -14,6 +14,8 @@ Traduction française non officielle de la ROM hack GBA **Pokémon Odyssey COMPL
 
 > **[⬇ Télécharger le dernier patch](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/releases/latest)** · [Comment jouer](#comment-jouer) · [Signaler un bug](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/issues/new/choose) · 💬 [Discussions](https://github.com/Shadowix84/Pokemon-Odyssey-Fr/discussions) · 🇬🇧 [In English](#in-english)
 
+> ℹ️ **Accord du créateur** : Paco Scarso, le créateur du hack, **n'a pas encore validé** cette traduction française. Une demande d'accord lui a été envoyée ; cette mention sera mise à jour dès qu'il aura répondu.
+
 ## À propos du jeu
 
 > Bienvenue à Talrega, une île mystérieuse dont le destin est intimement lié à un immense labyrinthe : le Labyrinthe d'Yggdrasil.
@@ -301,10 +303,13 @@ Les bugs et les fautes, eux, se signalent dans les [issues](https://github.com/S
 
 - Équipe de Pokémon Odyssey, pour la ROM hack d'origine : retrouve le créateur (Paco Scarso) et ses projets sur [sa page de liens](https://linktr.ee/pacoscarso)
 - Traduction française : Shadowix84
+- Cette traduction n'a pas été validée par le créateur du hack : une demande d'accord lui a été envoyée (réponse en attente)
 
 ## In English
 
 **What is this?** ([trailer](#bande-annonce)) An unofficial, fan-made French translation of the GBA ROM hack **Pokémon Odyssey COMPLETE**, for **v4.1.1 (EXPANDED BAG)** and **v4.0.3 (Savefile Compatibility)**, based on Pokémon FireRed. Every release contains one patch for each version. The translation is complete: names, menus, battle messages, descriptions, all of the story dialogue, the Pokédex, event scripts and the credits are in French.
+
+> ℹ️ **Creator's approval**: Paco Scarso, the creator of the hack, has **not yet approved** this French translation. A request for permission has been sent to him; this note will be updated as soon as he replies.
 
 **Versions before FR4.1.30 have bugs** (the game can freeze when a party Pokémon that did not battle levels up). Always use the latest patch: save files are compatible.
 
@@ -326,4 +331,5 @@ No ROM is distributed here, only the translation patch. Each patch applies direc
 ## Mentions
 
 Projet de fans, non officiel et gratuit. Pokémon est une marque de Nintendo, Game Freak et The Pokémon Company.
+Traduction non validée par le créateur du hack (demande d'accord envoyée).
 Aucune ROM n'est fournie : seul le patch de traduction est distribué.
